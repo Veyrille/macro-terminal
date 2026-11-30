@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-11-29 12:39:29",
+  "updated_at_bjt": "2026-11-30 13:11:04",
   "series": {
     "CPIAUCSL": {
       "date": "2026-10-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 4.0
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "latest": 3.75,
       "prev": 3.75,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "value": 3.75
         }
       ],
@@ -1873,9 +1873,75 @@
       ]
     }
   },
-  "expectations": {},
-  "future_expectations": {},
-  "future_expectation_details": {},
+  "expectations": {
+    "ism_mfg": 55.2,
+    "JTSJOL": 749.0,
+    "ICSA": 18.8,
+    "ism_svc": 54.6,
+    "CES0500000003": 0.3,
+    "PAYEMS": 9.2,
+    "UNRATE": 4.1
+  },
+  "future_expectations": {
+    "ism_mfg": 55.2,
+    "JTSJOL": 749.0,
+    "ICSA": 18.8,
+    "ism_svc": 54.6,
+    "CES0500000003": 0.3,
+    "PAYEMS": 9.2,
+    "UNRATE": 4.1
+  },
+  "future_expectation_details": {
+    "ism_mfg": {
+      "forecast": 55.2,
+      "previous": 55.5,
+      "date": "2026-12-01T10:00:00-05:00",
+      "title": "ISM Manufacturing PMI",
+      "impact": "Medium"
+    },
+    "JTSJOL": {
+      "forecast": 749.0,
+      "previous": 752.0,
+      "date": "2026-12-01T10:00:00-05:00",
+      "title": "JOLTS Job Openings",
+      "impact": "Medium"
+    },
+    "ICSA": {
+      "forecast": 18.8,
+      "previous": 18.9,
+      "date": "2026-12-03T08:30:00-05:00",
+      "title": "Unemployment Claims",
+      "impact": "Low"
+    },
+    "ism_svc": {
+      "forecast": 54.6,
+      "previous": 54.5,
+      "date": "2026-12-03T10:00:00-05:00",
+      "title": "ISM Services PMI",
+      "impact": "Medium"
+    },
+    "CES0500000003": {
+      "forecast": 0.3,
+      "previous": 0.4,
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Average Hourly Earnings m/m",
+      "impact": "High"
+    },
+    "PAYEMS": {
+      "forecast": 9.2,
+      "previous": 16.5,
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Non-Farm Employment Change",
+      "impact": "High"
+    },
+    "UNRATE": {
+      "forecast": 4.1,
+      "previous": 4.1,
+      "date": "2026-12-04T08:30:00-05:00",
+      "title": "Unemployment Rate",
+      "impact": "High"
+    }
+  },
   "actuals": {
     "CPIAUCSL": 0.35,
     "CPILFESL": 0.3,
