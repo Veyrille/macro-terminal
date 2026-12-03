@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-04 04:08:12",
+  "updated_at_bjt": "2026-12-04 06:53:07",
   "series": {
     "CPIAUCSL": {
       "date": "2026-10-01",
@@ -1515,9 +1515,9 @@
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-01",
-      "latest": 4.84,
-      "prev": 4.74,
+      "date": "2026-12-02",
+      "latest": 4.86,
+      "prev": 4.84,
       "history": [
         {
           "date": "2025-01-31",
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-01",
-          "value": 4.84
+          "date": "2026-12-02",
+          "value": 4.86
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-01",
-      "latest": 5.06,
-      "prev": 4.93,
+      "date": "2026-12-02",
+      "latest": 5.07,
+      "prev": 5.06,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-01",
-          "value": 5.06
+          "date": "2026-12-02",
+          "value": 5.07
         }
       ],
       "name": "10 年期美债收益率"
@@ -1920,8 +1920,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.21,
-    "DGS2": 4.84,
-    "DGS10": 5.06,
+    "DGS2": 4.86,
+    "DGS10": 5.07,
     "DTWEXBGS": 123.99
   },
   "actual_details": {
@@ -2017,17 +2017,17 @@
       "source": "fred"
     },
     "DGS2": {
-      "actual": 4.84,
+      "actual": 4.86,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 5.06,
+      "actual": 5.07,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2052,8 +2052,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.21,
-    "DGS2": 4.84,
-    "DGS10": 5.06,
+    "DGS2": 4.86,
+    "DGS10": 5.07,
     "DTWEXBGS": 123.99
   }
 }
