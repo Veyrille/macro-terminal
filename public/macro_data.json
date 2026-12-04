@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-04 20:05:24",
+  "updated_at_bjt": "2026-12-05 05:34:49",
   "series": {
     "CPIAUCSL": {
       "date": "2026-10-01",
@@ -638,15 +638,11 @@
       "name": "核心 PPI"
     },
     "PAYEMS": {
-      "date": "2026-10-01",
-      "latest": 16.5,
-      "prev": 6.0,
-      "raw": 159293.0,
+      "date": "2026-11-01",
+      "latest": -0.6,
+      "prev": 14.4,
+      "raw": 159209.0,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 13.4
-        },
         {
           "date": "2024-12-01",
           "value": 23.7
@@ -733,24 +729,24 @@
         },
         {
           "date": "2026-09-01",
-          "value": 6.0
+          "value": 0.3
         },
         {
           "date": "2026-10-01",
-          "value": 16.5
+          "value": 14.4
+        },
+        {
+          "date": "2026-11-01",
+          "value": -0.6
         }
       ],
       "name": "非农就业人数"
     },
     "UNRATE": {
-      "date": "2026-10-01",
-      "latest": 4.1,
-      "prev": 4.2,
+      "date": "2026-11-01",
+      "latest": 4.0,
+      "prev": 4.1,
       "history": [
-        {
-          "date": "2024-10-01",
-          "value": 4.1
-        },
         {
           "date": "2024-11-01",
           "value": 4.2
@@ -842,21 +838,21 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4.0
         }
       ],
       "name": "失业率"
     },
     "CES0500000003": {
-      "date": "2026-10-01",
-      "latest": 0.37,
-      "prev": 0.26,
-      "yoy": 3.12,
-      "raw": 38.0,
+      "date": "2026-11-01",
+      "latest": 0.21,
+      "prev": 0.37,
+      "yoy": 2.97,
+      "raw": 38.1,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 0.39
-        },
         {
           "date": "2024-12-01",
           "value": 0.25
@@ -943,11 +939,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 0.26
+          "value": 0.32
         },
         {
           "date": "2026-10-01",
           "value": 0.37
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.21
         }
       ],
       "name": "平均时薪"
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 4.0
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "latest": 3.75,
       "prev": 3.75,
       "history": [
@@ -1508,16 +1508,16 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-04",
           "value": 3.75
         }
       ],
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "latest": 4.86,
-      "prev": 4.84,
+      "prev": 4.86,
       "history": [
         {
           "date": "2025-01-31",
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "value": 4.86
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-02",
-      "latest": 5.07,
-      "prev": 5.06,
+      "date": "2026-12-03",
+      "latest": 5.08,
+      "prev": 5.07,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-02",
-          "value": 5.07
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ],
       "name": "10 年期美债收益率"
@@ -1873,39 +1873,9 @@
       ]
     }
   },
-  "expectations": {
-    "CES0500000003": 0.3,
-    "PAYEMS": 9.2,
-    "UNRATE": 4.1
-  },
-  "future_expectations": {
-    "CES0500000003": 0.3,
-    "PAYEMS": 9.2,
-    "UNRATE": 4.1
-  },
-  "future_expectation_details": {
-    "CES0500000003": {
-      "forecast": 0.3,
-      "previous": 0.4,
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Average Hourly Earnings m/m",
-      "impact": "High"
-    },
-    "PAYEMS": {
-      "forecast": 9.2,
-      "previous": 16.5,
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Non-Farm Employment Change",
-      "impact": "High"
-    },
-    "UNRATE": {
-      "forecast": 4.1,
-      "previous": 4.1,
-      "date": "2026-12-04T08:30:00-05:00",
-      "title": "Unemployment Rate",
-      "impact": "High"
-    }
-  },
+  "expectations": {},
+  "future_expectations": {},
+  "future_expectation_details": {},
   "actuals": {
     "CPIAUCSL": 0.35,
     "CPILFESL": 0.3,
@@ -1913,15 +1883,15 @@
     "PCEPILFE": 0.29,
     "PPIFIS": 0.35,
     "PPIFES": 0.33,
-    "PAYEMS": 16.5,
-    "UNRATE": 4.1,
-    "CES0500000003": 0.37,
+    "PAYEMS": -0.6,
+    "UNRATE": 4.0,
+    "CES0500000003": 0.21,
     "ICSA": 18.1,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.21,
     "DGS2": 4.86,
-    "DGS10": 5.07,
+    "DGS10": 5.08,
     "DTWEXBGS": 123.99
   },
   "actual_details": {
@@ -1968,24 +1938,24 @@
       "source": "fred"
     },
     "PAYEMS": {
-      "actual": 16.5,
+      "actual": -0.6,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "UNRATE": {
-      "actual": 4.1,
+      "actual": 4.0,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "CES0500000003": {
-      "actual": 0.37,
+      "actual": 0.21,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "ICSA": {
@@ -2020,14 +1990,14 @@
       "actual": 4.86,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 5.07,
+      "actual": 5.08,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2045,15 +2015,15 @@
     "PCEPILFE": 0.29,
     "PPIFIS": 0.35,
     "PPIFES": 0.33,
-    "PAYEMS": 16.5,
-    "UNRATE": 4.1,
-    "CES0500000003": 0.37,
+    "PAYEMS": -0.6,
+    "UNRATE": 4.0,
+    "CES0500000003": 0.21,
     "ICSA": 18.1,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.21,
     "DGS2": 4.86,
-    "DGS10": 5.07,
+    "DGS10": 5.08,
     "DTWEXBGS": 123.99
   }
 }
