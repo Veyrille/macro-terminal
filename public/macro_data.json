@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-12 20:59:20",
+  "updated_at_bjt": "2026-12-13 18:50:39",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-12",
           "value": 4.0
         }
       ],
@@ -1873,9 +1873,48 @@
       ]
     }
   },
-  "expectations": {},
-  "future_expectations": {},
-  "future_expectation_details": {},
+  "expectations": {
+    "PPIFES": 0.2,
+    "PPIFIS": -0.2,
+    "RSAFS": 0.0,
+    "ICSA": 19.5
+  },
+  "future_expectations": {
+    "PPIFES": 0.2,
+    "PPIFIS": -0.2,
+    "RSAFS": 0.0,
+    "ICSA": 19.5
+  },
+  "future_expectation_details": {
+    "PPIFES": {
+      "forecast": 0.2,
+      "previous": 0.3,
+      "date": "2026-12-15T08:30:00-05:00",
+      "title": "Core PPI m/m",
+      "impact": "High"
+    },
+    "PPIFIS": {
+      "forecast": -0.2,
+      "previous": 0.3,
+      "date": "2026-12-15T08:30:00-05:00",
+      "title": "PPI m/m",
+      "impact": "High"
+    },
+    "RSAFS": {
+      "forecast": 0.0,
+      "previous": 0.2,
+      "date": "2026-12-16T08:30:00-05:00",
+      "title": "Retail Sales m/m",
+      "impact": "High"
+    },
+    "ICSA": {
+      "forecast": 19.5,
+      "previous": 19.3,
+      "date": "2026-12-17T08:30:00-05:00",
+      "title": "Unemployment Claims",
+      "impact": "Low"
+    }
+  },
   "actuals": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
