@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-15 19:57:15",
+  "updated_at_bjt": "2026-12-16 01:40:51",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -426,16 +426,12 @@
       "name": "核心 PCE"
     },
     "PPIFIS": {
-      "date": "2026-10-01",
-      "latest": 0.35,
-      "prev": 1.41,
-      "yoy": 6.52,
-      "raw": 160.254,
+      "date": "2026-11-01",
+      "latest": -0.13,
+      "prev": 0.09,
+      "yoy": 5.74,
+      "raw": 159.731,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 0.1
-        },
         {
           "date": "2024-12-01",
           "value": 0.41
@@ -514,34 +510,34 @@
         },
         {
           "date": "2026-07-01",
-          "value": 0.1
+          "value": 0.15
         },
         {
           "date": "2026-08-01",
-          "value": 0.41
+          "value": 0.4
         },
         {
           "date": "2026-09-01",
-          "value": 1.41
+          "value": 1.42
         },
         {
           "date": "2026-10-01",
-          "value": 0.35
+          "value": 0.09
+        },
+        {
+          "date": "2026-11-01",
+          "value": -0.13
         }
       ],
       "name": "PPI 生产者价格指数"
     },
     "PPIFES": {
-      "date": "2026-10-01",
-      "latest": 0.33,
-      "prev": 0.82,
-      "yoy": 5.04,
-      "raw": 156.74,
+      "date": "2026-11-01",
+      "latest": 0.44,
+      "prev": -0.01,
+      "yoy": 4.94,
+      "raw": 156.991,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": -0.0
-        },
         {
           "date": "2024-12-01",
           "value": 0.32
@@ -620,19 +616,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 0.28
+          "value": 0.33
         },
         {
           "date": "2026-08-01",
-          "value": 0.19
+          "value": 0.18
         },
         {
           "date": "2026-09-01",
-          "value": 0.82
+          "value": 0.84
         },
         {
           "date": "2026-10-01",
-          "value": 0.33
+          "value": -0.01
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.44
         }
       ],
       "name": "核心 PPI"
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "value": 4.0
         }
       ],
@@ -1874,32 +1874,14 @@
     }
   },
   "expectations": {
-    "PPIFES": 0.2,
-    "PPIFIS": -0.1,
     "RSAFS": 0.0,
     "ICSA": 19.5
   },
   "future_expectations": {
-    "PPIFES": 0.2,
-    "PPIFIS": -0.1,
     "RSAFS": 0.0,
     "ICSA": 19.5
   },
   "future_expectation_details": {
-    "PPIFES": {
-      "forecast": 0.2,
-      "previous": 0.3,
-      "date": "2026-12-15T08:30:00-05:00",
-      "title": "Core PPI m/m",
-      "impact": "High"
-    },
-    "PPIFIS": {
-      "forecast": -0.1,
-      "previous": 0.3,
-      "date": "2026-12-15T08:30:00-05:00",
-      "title": "PPI m/m",
-      "impact": "High"
-    },
     "RSAFS": {
       "forecast": 0.0,
       "previous": 0.2,
@@ -1920,8 +1902,8 @@
     "CPILFESL": 0.24,
     "PCEPI": 0.32,
     "PCEPILFE": 0.29,
-    "PPIFIS": 0.35,
-    "PPIFES": 0.33,
+    "PPIFIS": -0.13,
+    "PPIFES": 0.44,
     "PAYEMS": -0.6,
     "UNRATE": 4.0,
     "CES0500000003": 0.21,
@@ -1963,17 +1945,17 @@
       "source": "fred"
     },
     "PPIFIS": {
-      "actual": 0.35,
+      "actual": -0.13,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "PPIFES": {
-      "actual": 0.33,
+      "actual": 0.44,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "PAYEMS": {
@@ -2052,8 +2034,8 @@
     "CPILFESL": 0.24,
     "PCEPI": 0.32,
     "PCEPILFE": 0.29,
-    "PPIFIS": 0.35,
-    "PPIFES": 0.33,
+    "PPIFIS": -0.13,
+    "PPIFES": 0.44,
     "PAYEMS": -0.6,
     "UNRATE": 4.0,
     "CES0500000003": 0.21,
