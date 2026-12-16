@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-16 18:36:44",
+  "updated_at_bjt": "2026-12-17 05:53:15",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1201,16 +1201,12 @@
       "name": "GDP 季度增速"
     },
     "RSAFS": {
-      "date": "2026-10-01",
-      "latest": 0.21,
-      "prev": 0.83,
-      "yoy": 6.82,
-      "raw": 748220.0,
+      "date": "2026-11-01",
+      "latest": 0.01,
+      "prev": 0.29,
+      "yoy": 6.25,
+      "raw": 748738.0,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 0.57
-        },
         {
           "date": "2024-12-01",
           "value": 0.89
@@ -1257,11 +1253,11 @@
         },
         {
           "date": "2025-11-01",
-          "value": 0.72
+          "value": 0.61
         },
         {
           "date": "2025-12-01",
-          "value": 0.11
+          "value": 0.22
         },
         {
           "date": "2026-01-01",
@@ -1297,17 +1293,21 @@
         },
         {
           "date": "2026-09-01",
-          "value": 0.83
+          "value": 0.82
         },
         {
           "date": "2026-10-01",
-          "value": 0.21
+          "value": 0.29
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.01
         }
       ],
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,16 +1508,16 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "value": 4.0
         }
       ],
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-14",
-      "latest": 4.72,
-      "prev": 4.74,
+      "date": "2026-12-15",
+      "latest": 4.67,
+      "prev": 4.72,
       "history": [
         {
           "date": "2025-01-31",
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-14",
-          "value": 4.72
+          "date": "2026-12-15",
+          "value": 4.67
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-14",
-      "latest": 4.86,
-      "prev": 4.88,
+      "date": "2026-12-15",
+      "latest": 4.84,
+      "prev": 4.86,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-14",
-          "value": 4.86
+          "date": "2026-12-15",
+          "value": 4.84
         }
       ],
       "name": "10 年期美债收益率"
@@ -1874,21 +1874,12 @@
     }
   },
   "expectations": {
-    "RSAFS": 0.0,
     "ICSA": 19.5
   },
   "future_expectations": {
-    "RSAFS": 0.0,
     "ICSA": 19.5
   },
   "future_expectation_details": {
-    "RSAFS": {
-      "forecast": 0.0,
-      "previous": 0.2,
-      "date": "2026-12-16T08:30:00-05:00",
-      "title": "Retail Sales m/m",
-      "impact": "High"
-    },
     "ICSA": {
       "forecast": 19.5,
       "previous": 19.3,
@@ -1910,9 +1901,9 @@
     "ICSA": 19.3,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
-    "RSAFS": 0.21,
-    "DGS2": 4.72,
-    "DGS10": 4.86,
+    "RSAFS": 0.01,
+    "DGS2": 4.67,
+    "DGS10": 4.84,
     "DTWEXBGS": 125.16
   },
   "actual_details": {
@@ -2001,24 +1992,24 @@
       "source": "fred"
     },
     "RSAFS": {
-      "actual": 0.21,
+      "actual": 0.01,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "DGS2": {
-      "actual": 4.72,
+      "actual": 4.67,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 4.86,
+      "actual": 4.84,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2042,9 +2033,9 @@
     "ICSA": 19.3,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
-    "RSAFS": 0.21,
-    "DGS2": 4.72,
-    "DGS10": 4.86,
+    "RSAFS": 0.01,
+    "DGS2": 4.67,
+    "DGS10": 4.84,
     "DTWEXBGS": 125.16
   }
 }
