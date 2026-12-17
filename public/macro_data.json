@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-17 11:55:43",
+  "updated_at_bjt": "2026-12-18 02:35:11",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -953,9 +953,9 @@
       "name": "平均时薪"
     },
     "ICSA": {
-      "date": "2026-12-05",
-      "latest": 19.3,
-      "prev": 18.1,
+      "date": "2026-12-12",
+      "latest": 18.1,
+      "prev": 19.5,
       "history": [
         {
           "date": "2025-01-25",
@@ -1050,8 +1050,8 @@
           "value": 18.1
         },
         {
-          "date": "2026-12-05",
-          "value": 19.3
+          "date": "2026-12-12",
+          "value": 18.1
         }
       ],
       "name": "初请失业金人数"
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "value": 4.0
         }
       ],
@@ -1873,21 +1873,9 @@
       ]
     }
   },
-  "expectations": {
-    "ICSA": 19.5
-  },
-  "future_expectations": {
-    "ICSA": 19.5
-  },
-  "future_expectation_details": {
-    "ICSA": {
-      "forecast": 19.5,
-      "previous": 19.3,
-      "date": "2026-12-17T08:30:00-05:00",
-      "title": "Unemployment Claims",
-      "impact": "Low"
-    }
-  },
+  "expectations": {},
+  "future_expectations": {},
+  "future_expectation_details": {},
   "actuals": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
@@ -1898,7 +1886,7 @@
     "PAYEMS": -0.6,
     "UNRATE": 4.0,
     "CES0500000003": 0.21,
-    "ICSA": 19.3,
+    "ICSA": 18.1,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
@@ -1971,10 +1959,10 @@
       "source": "fred"
     },
     "ICSA": {
-      "actual": 19.3,
+      "actual": 18.1,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-05",
+      "date": "2026-12-12",
       "source": "fred"
     },
     "JTSJOL": {
@@ -2030,7 +2018,7 @@
     "PAYEMS": -0.6,
     "UNRATE": 4.0,
     "CES0500000003": 0.21,
-    "ICSA": 19.3,
+    "ICSA": 18.1,
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
