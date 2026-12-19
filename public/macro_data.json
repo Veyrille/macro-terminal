@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-19 03:38:15",
+  "updated_at_bjt": "2026-12-19 11:08:19",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1515,9 +1515,9 @@
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-16",
-      "latest": 4.71,
-      "prev": 4.67,
+      "date": "2026-12-17",
+      "latest": 4.81,
+      "prev": 4.71,
       "history": [
         {
           "date": "2025-01-31",
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-16",
-          "value": 4.71
+          "date": "2026-12-17",
+          "value": 4.81
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-16",
-      "latest": 4.9,
-      "prev": 4.84,
+      "date": "2026-12-17",
+      "latest": 4.99,
+      "prev": 4.9,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-16",
-          "value": 4.9
+          "date": "2026-12-17",
+          "value": 4.99
         }
       ],
       "name": "10 年期美债收益率"
@@ -1890,8 +1890,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
-    "DGS2": 4.71,
-    "DGS10": 4.9,
+    "DGS2": 4.81,
+    "DGS10": 4.99,
     "DTWEXBGS": 125.16
   },
   "actual_details": {
@@ -1987,17 +1987,17 @@
       "source": "fred"
     },
     "DGS2": {
-      "actual": 4.71,
+      "actual": 4.81,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 4.9,
+      "actual": 4.99,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2022,8 +2022,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
-    "DGS2": 4.71,
-    "DGS10": 4.9,
+    "DGS2": 4.81,
+    "DGS10": 4.99,
     "DTWEXBGS": 125.16
   }
 }
