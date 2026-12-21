@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-20 10:52:12",
+  "updated_at_bjt": "2026-12-21 11:10:14",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "value": 4.0
         }
       ],
@@ -1873,9 +1873,39 @@
       ]
     }
   },
-  "expectations": {},
-  "future_expectations": {},
-  "future_expectation_details": {},
+  "expectations": {
+    "PCEPILFE": 0.2,
+    "A191RL1Q225SBEA": 4.3,
+    "ICSA": 19.0
+  },
+  "future_expectations": {
+    "PCEPILFE": 0.2,
+    "A191RL1Q225SBEA": 4.3,
+    "ICSA": 19.0
+  },
+  "future_expectation_details": {
+    "PCEPILFE": {
+      "forecast": 0.2,
+      "previous": 0.3,
+      "date": "2026-12-23T08:30:00-05:00",
+      "title": "Core PCE Price Index m/m",
+      "impact": "High"
+    },
+    "A191RL1Q225SBEA": {
+      "forecast": 4.3,
+      "previous": 4.3,
+      "date": "2026-12-23T08:30:00-05:00",
+      "title": "Final GDP q/q",
+      "impact": "High"
+    },
+    "ICSA": {
+      "forecast": 19.0,
+      "previous": 18.1,
+      "date": "2026-12-24T08:30:00-05:00",
+      "title": "Unemployment Claims",
+      "impact": "Low"
+    }
+  },
   "actuals": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
