@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-23 12:02:56",
+  "updated_at_bjt": "2026-12-24 03:40:22",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -214,16 +214,12 @@
       "name": "核心 CPI"
     },
     "PCEPI": {
-      "date": "2026-10-01",
-      "latest": 0.32,
-      "prev": 0.5,
-      "yoy": 3.84,
-      "raw": 132.703,
+      "date": "2026-11-01",
+      "latest": 0.06,
+      "prev": 0.34,
+      "yoy": 3.75,
+      "raw": 132.847,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 0.15
-        },
         {
           "date": "2024-12-01",
           "value": 0.26
@@ -310,26 +306,26 @@
         },
         {
           "date": "2026-09-01",
-          "value": 0.5
+          "value": 0.53
         },
         {
           "date": "2026-10-01",
-          "value": 0.32
+          "value": 0.34
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.06
         }
       ],
       "name": "PCE 物价指数"
     },
     "PCEPILFE": {
-      "date": "2026-10-01",
-      "latest": 0.29,
-      "prev": 0.32,
-      "yoy": 3.26,
-      "raw": 131.312,
+      "date": "2026-11-01",
+      "latest": 0.25,
+      "prev": 0.31,
+      "yoy": 3.41,
+      "raw": 131.71,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 0.14
-        },
         {
           "date": "2024-12-01",
           "value": 0.17
@@ -412,15 +408,19 @@
         },
         {
           "date": "2026-08-01",
-          "value": 0.27
+          "value": 0.28
         },
         {
           "date": "2026-09-01",
-          "value": 0.32
+          "value": 0.35
         },
         {
           "date": "2026-10-01",
-          "value": 0.29
+          "value": 0.31
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.25
         }
       ],
       "name": "核心 PCE"
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "value": 4.0
         }
       ],
@@ -1873,44 +1873,14 @@
       ]
     }
   },
-  "expectations": {
-    "PCEPILFE": 0.2,
-    "A191RL1Q225SBEA": 4.3,
-    "ICSA": 19.0
-  },
-  "future_expectations": {
-    "PCEPILFE": 0.2,
-    "A191RL1Q225SBEA": 4.3,
-    "ICSA": 19.0
-  },
-  "future_expectation_details": {
-    "PCEPILFE": {
-      "forecast": 0.2,
-      "previous": 0.3,
-      "date": "2026-12-23T08:30:00-05:00",
-      "title": "Core PCE Price Index m/m",
-      "impact": "High"
-    },
-    "A191RL1Q225SBEA": {
-      "forecast": 4.3,
-      "previous": 4.3,
-      "date": "2026-12-23T08:30:00-05:00",
-      "title": "Final GDP q/q",
-      "impact": "High"
-    },
-    "ICSA": {
-      "forecast": 19.0,
-      "previous": 18.1,
-      "date": "2026-12-24T08:30:00-05:00",
-      "title": "Unemployment Claims",
-      "impact": "Low"
-    }
-  },
+  "expectations": {},
+  "future_expectations": {},
+  "future_expectation_details": {},
   "actuals": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
-    "PCEPI": 0.32,
-    "PCEPILFE": 0.29,
+    "PCEPI": 0.06,
+    "PCEPILFE": 0.25,
     "PPIFIS": -0.13,
     "PPIFES": 0.44,
     "PAYEMS": -0.6,
@@ -1940,17 +1910,17 @@
       "source": "fred"
     },
     "PCEPI": {
-      "actual": 0.32,
+      "actual": 0.06,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "PCEPILFE": {
-      "actual": 0.29,
+      "actual": 0.25,
       "forecast": null,
       "previous": null,
-      "date": "2026-10-01",
+      "date": "2026-11-01",
       "source": "fred"
     },
     "PPIFIS": {
@@ -2041,8 +2011,8 @@
   "fred_latest": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
-    "PCEPI": 0.32,
-    "PCEPILFE": 0.29,
+    "PCEPI": 0.06,
+    "PCEPILFE": 0.25,
     "PPIFIS": -0.13,
     "PPIFES": 0.44,
     "PAYEMS": -0.6,
