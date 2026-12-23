@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-23 04:45:53",
+  "updated_at_bjt": "2026-12-23 12:02:56",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1515,8 +1515,8 @@
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-18",
-      "latest": 4.81,
+      "date": "2026-12-21",
+      "latest": 4.86,
       "prev": 4.81,
       "history": [
         {
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-18",
-          "value": 4.81
+          "date": "2026-12-21",
+          "value": 4.86
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-18",
-      "latest": 4.98,
-      "prev": 4.99,
+      "date": "2026-12-21",
+      "latest": 5.02,
+      "prev": 4.98,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-18",
-          "value": 4.98
+          "date": "2026-12-21",
+          "value": 5.02
         }
       ],
       "name": "10 年期美债收益率"
@@ -1920,8 +1920,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
-    "DGS2": 4.81,
-    "DGS10": 4.98,
+    "DGS2": 4.86,
+    "DGS10": 5.02,
     "DTWEXBGS": 125.88
   },
   "actual_details": {
@@ -2017,17 +2017,17 @@
       "source": "fred"
     },
     "DGS2": {
-      "actual": 4.81,
+      "actual": 4.86,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 4.98,
+      "actual": 5.02,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2052,8 +2052,8 @@
     "JTSJOL": 773.9,
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
-    "DGS2": 4.81,
-    "DGS10": 4.98,
+    "DGS2": 4.86,
+    "DGS10": 5.02,
     "DTWEXBGS": 125.88
   }
 }
