@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-28 11:55:31",
+  "updated_at_bjt": "2026-12-29 07:28:46",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,14 +1508,14 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "value": 4.0
         }
       ],
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "latest": 4.85,
       "prev": 4.86,
       "history": [
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-22",
+          "date": "2026-12-24",
           "value": 4.85
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-22",
-      "latest": 5.02,
-      "prev": 5.02,
+      "date": "2026-12-24",
+      "latest": 5.04,
+      "prev": 5.03,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,16 +1716,16 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-22",
-          "value": 5.02
+          "date": "2026-12-24",
+          "value": 5.04
         }
       ],
       "name": "10 年期美债收益率"
     },
     "DTWEXBGS": {
-      "date": "2026-12-18",
-      "latest": 125.88,
-      "prev": 125.78,
+      "date": "2026-12-24",
+      "latest": 125.37,
+      "prev": 125.71,
       "history": [
         {
           "date": "2025-01-31",
@@ -1820,8 +1820,8 @@
           "value": 124.33
         },
         {
-          "date": "2026-12-18",
-          "value": 125.88
+          "date": "2026-12-24",
+          "value": 125.37
         }
       ],
       "name": "美元指数 (广义)"
@@ -1874,14 +1874,14 @@
     }
   },
   "expectations": {
-    "ICSA": 18.9
+    "ICSA": 18.8
   },
   "future_expectations": {
-    "ICSA": 18.9
+    "ICSA": 18.8
   },
   "future_expectation_details": {
     "ICSA": {
-      "forecast": 18.9,
+      "forecast": 18.8,
       "previous": 18.1,
       "date": "2026-12-31T08:30:00-05:00",
       "title": "Unemployment Claims",
@@ -1903,8 +1903,8 @@
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
     "DGS2": 4.85,
-    "DGS10": 5.02,
-    "DTWEXBGS": 125.88
+    "DGS10": 5.04,
+    "DTWEXBGS": 125.37
   },
   "actual_details": {
     "CPIAUCSL": {
@@ -2002,21 +2002,21 @@
       "actual": 4.85,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 5.02,
+      "actual": 5.04,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "source": "fred"
     },
     "DTWEXBGS": {
-      "actual": 125.88,
+      "actual": 125.37,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-18",
+      "date": "2026-12-24",
       "source": "fred"
     }
   },
@@ -2035,7 +2035,7 @@
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
     "DGS2": 4.85,
-    "DGS10": 5.02,
-    "DTWEXBGS": 125.88
+    "DGS10": 5.04,
+    "DTWEXBGS": 125.37
   }
 }
