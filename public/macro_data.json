@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-27 11:28:47",
+  "updated_at_bjt": "2026-12-28 11:55:31",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,7 +1508,7 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "value": 4.0
         }
       ],
@@ -1873,9 +1873,21 @@
       ]
     }
   },
-  "expectations": {},
-  "future_expectations": {},
-  "future_expectation_details": {},
+  "expectations": {
+    "ICSA": 18.9
+  },
+  "future_expectations": {
+    "ICSA": 18.9
+  },
+  "future_expectation_details": {
+    "ICSA": {
+      "forecast": 18.9,
+      "previous": 18.1,
+      "date": "2026-12-31T08:30:00-05:00",
+      "title": "Unemployment Claims",
+      "impact": "Low"
+    }
+  },
   "actuals": {
     "CPIAUCSL": -0.08,
     "CPILFESL": 0.24,
