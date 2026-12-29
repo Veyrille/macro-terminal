@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-30 05:02:00",
+  "updated_at_bjt": "2026-12-30 05:46:54",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1515,9 +1515,9 @@
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "latest": 4.85,
-      "prev": 4.86,
+      "prev": 4.85,
       "history": [
         {
           "date": "2025-01-31",
@@ -1612,16 +1612,16 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "value": 4.85
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "latest": 5.04,
-      "prev": 5.03,
+      "prev": 5.04,
       "history": [
         {
           "date": "2025-01-31",
@@ -1716,7 +1716,7 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-24",
+          "date": "2026-12-28",
           "value": 5.04
         }
       ],
@@ -2002,14 +2002,14 @@
       "actual": 4.85,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "fred"
     },
     "DGS10": {
       "actual": 5.04,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "source": "fred"
     },
     "DTWEXBGS": {
