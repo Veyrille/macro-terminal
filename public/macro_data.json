@@ -1,5 +1,5 @@
 {
-  "updated_at_bjt": "2026-12-30 12:11:41",
+  "updated_at_bjt": "2026-12-31 07:34:25",
   "series": {
     "CPIAUCSL": {
       "date": "2026-11-01",
@@ -1307,7 +1307,7 @@
       "name": "零售销售"
     },
     "DFEDTARU": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "latest": 4.25,
       "prev": 4.25,
       "history": [
@@ -1404,14 +1404,14 @@
           "value": 4.0
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "value": 4.25
         }
       ],
       "name": "联邦基金利率上限"
     },
     "DFEDTARL": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "latest": 4.0,
       "prev": 4.0,
       "history": [
@@ -1508,14 +1508,14 @@
           "value": 3.75
         },
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "value": 4.0
         }
       ],
       "name": "联邦基金利率下限"
     },
     "DGS2": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "latest": 4.85,
       "prev": 4.85,
       "history": [
@@ -1612,15 +1612,15 @@
           "value": 4.74
         },
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "value": 4.85
         }
       ],
       "name": "2 年期美债收益率"
     },
     "DGS10": {
-      "date": "2026-12-28",
-      "latest": 5.04,
+      "date": "2026-12-29",
+      "latest": 5.07,
       "prev": 5.04,
       "history": [
         {
@@ -1716,8 +1716,8 @@
           "value": 4.93
         },
         {
-          "date": "2026-12-28",
-          "value": 5.04
+          "date": "2026-12-29",
+          "value": 5.07
         }
       ],
       "name": "10 年期美债收益率"
@@ -1903,7 +1903,7 @@
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
     "DGS2": 4.85,
-    "DGS10": 5.04,
+    "DGS10": 5.07,
     "DTWEXBGS": 125.37
   },
   "actual_details": {
@@ -2002,14 +2002,14 @@
       "actual": 4.85,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "fred"
     },
     "DGS10": {
-      "actual": 5.04,
+      "actual": 5.07,
       "forecast": null,
       "previous": null,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "source": "fred"
     },
     "DTWEXBGS": {
@@ -2035,7 +2035,7 @@
     "A191RL1Q225SBEA": 4.3,
     "RSAFS": 0.01,
     "DGS2": 4.85,
-    "DGS10": 5.04,
+    "DGS10": 5.07,
     "DTWEXBGS": 125.37
   }
 }
